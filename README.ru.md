@@ -1,4 +1,4 @@
-# paraline-taskbar-autohide-fix
+# Paraline Taskbar Auto-Hide Fix (unofficial)
 Неофициальный патч для [Paraline](https://github.com/SamXop123/Paraline), который возвращает нормальное поведение автоскрытой панели задач Windows во время работы визуализатора.
 > Проект не связан с автором Paraline и не поддерживается им. Используйте на свой риск.
 
