@@ -1,0 +1,13 @@
+# Local backups created by patch-paraline.ps1
+backups/
+
+# Temporary extraction folders
+work/
+*.asar
+app/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
