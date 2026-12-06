@@ -1,4 +1,3 @@
-[Uploading README.md…]()
 # Paraline Taskbar Auto-Hide Fix (unofficial)
 
 An unofficial community patch for [Paraline](https://github.com/SamXop123/Paraline) that restores the Windows auto-hide taskbar behavior while the visualizer is running.
